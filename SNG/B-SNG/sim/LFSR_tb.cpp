@@ -1,7 +1,7 @@
 #include <stdio.h>
 #include <stdlib.h>
 #include "VLFSR4.h"
-#include "verilated_vcd_c.h"+
+#include "verilated_vcd_c.h"
 
 // 模板文件，請根據實際情況修改
 // 如：top 需改成要測試的模組名稱、sc_time_stamp 的參數len 需改成需要測試的時間週期

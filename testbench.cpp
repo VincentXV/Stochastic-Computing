@@ -8,7 +8,7 @@
 // Note: 目前clk的產生是一高一低，因此main_time += 2時，才產生一個完整的clk
 
 vluint64_t main_time = 0;                        // 模擬計時器
-int time_len = 32;                              // 模擬時間長度
+int time_len = 32;                               // 模擬時間長度
 
 double sc_time_stamp(int len)
 {
@@ -20,7 +20,7 @@ int main(int argc, char **argv){
     Verilated::traceEverOn(true);           // 開啟 trace 功能
 
     VerilatedVcdC* tfp = new VerilatedVcdC; // 建立 trace wave 物件
-    Vtop* top = new Vtop;               // 建立模組實例
+    Vtop* top = new Vtop;                   // 建立模組實例
     top -> trace(tfp, 0);                   // 將模組訊號掛載到波形物件上，0 表示記錄所有層級
     tfp -> open("wave.vcd");                // 開啟波形檔案
 
